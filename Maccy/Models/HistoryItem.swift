@@ -171,7 +171,7 @@ class HistoryItem {
       return nil
     }
 
-    return NSAttributedString(html: data, documentAttributes: nil)
+    return NSAttributedString(safeHTML: data)
   }
 
   var imageData: Data? {

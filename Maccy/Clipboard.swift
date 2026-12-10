@@ -287,7 +287,7 @@ class Clipboard {
     }
 
     if let html = item.data(forType: .html) {
-      if let attributedString = NSAttributedString(html: html, documentAttributes: nil) {
+      if let attributedString = NSAttributedString(safeHTML: html) {
         return !attributedString.string.isEmpty
       }
     }
